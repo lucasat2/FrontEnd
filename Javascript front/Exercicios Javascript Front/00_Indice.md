@@ -1,0 +1,28 @@
+# Exercícios de JavaScript — Front-end
+
+Total: 24 documentos
+
+- [[Aula 01 - Introdução - Exercícios]]
+- [[Aula 02 - Variáveis e Operadores - Exercícios]]
+- [[Aula 03A - IF e ELSE - Exercícios]]
+- [[Aula 03B - Switch - Exercícios]]
+- [[Aula 03C - FOR - Exercícios]]
+- [[Aula 03D - While - Exercícios]]
+- [[Aula 03E - Controle de Fluxo - Exercícios]]
+- [[Aula 04 - Funções - Exercícios]]
+- [[Aula 04 - Switch - Exercícios]]
+- [[Aula 05 - Arrays - Exercícios]]
+- [[Aula 06 - Objetos - Exercícios]]
+- [[Aula 07 - Manipulação de Strings - Exercícios]]
+- [[Aula 08 - Manipulação de Números - Exercícios]]
+- [[Aula 09 - Tipos de dados e conversão - Exercícios]]
+- [[Aula 10 - Arrays Multidimensionais e Métodos de Arrays e Objetos - Exercícios]]
+- [[Aula 11 - Escopo Global, Local e Closures - Exercícios]]
+- [[Aula 12 - Introdução ao DOM - Exercícios]]
+- [[Aula 13 - Eventos, Temporizadores e Promises - Exercícios]]
+- [[Aula 14 - Execução Síncrona, Assíncrona e Async e Await - Exercícios]]
+- [[Aula 15 - Formulários - Captura, Validação e Envio - Exercícios]]
+- [[Aula 16 - JSON - Conversões e Comunicação com APIs - Exercícios]]
+- [[Aula 17 - Programação Orientada a Objetos (POO) - Exercícios]]
+- [[Aula 18 - APIs REST e Requisições HTTP com Fetch - Exercícios]]
+- [[Aula 19 - Além do Fetch - Ferramentas para Requisições e Dados de APIs - Exercícios]]
