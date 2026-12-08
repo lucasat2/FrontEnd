@@ -1,0 +1,173 @@
+
+
+/* 1. Variáveis: a paleta do site inteiro */
+:root {
+    --cor-primaria: #6c5ce7;
+    --cor-texto: #2d3436;
+    --cor-fundo: #f4f6fb;
+    --cor-card: #ffffff;
+    --fonte: "Segoe UI", Arial, sans-serif;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+/* o * seleciona todos os elementos */
+
+body {
+    margin: 0;
+    font-family: var(--fonte);
+    color: var(--cor-texto);
+    background: var(--cor-fundo);
+    line-height: 1.6;
+}
+
+
+section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 48px 20px;
+}
+
+h2 {
+    color: var(--cor-primaria);
+}
+
+/* 3. Topo e menu */
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 20px;
+    background: var(--cor-card);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.logo {
+    font-weight: 700;
+    color: var(--cor-primaria);
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    color: var(--cor-texto);
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+    color: var(--cor-primaria);
+}
+
+.hero {
+    text-align: center;
+}
+
+.foto {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.subtitulo {
+    font-size: 1.2rem;
+    max-width: 560px;
+    margin: 0 auto 24px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background: var(--cor-primaria);
+    color: #fff;
+    font-size: 1rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    opacity: 0.9;
+}
+
+/* 5. Habilidades */
+.etiquetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.etiquetas li {
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--cor-card);
+    border: 2px solid var(--cor-primaria);
+}
+
+/* 6. Projetos */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 12px;
+    background: var(--cor-card);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card a {
+    color: var(--cor-primaria);
+    font-weight: 700;
+}
+
+/* 7. Formulário */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 520px;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 10px;
+    border: 2px solid #dfe6e9;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: 3px solid var(--cor-primaria);
+}
+
+/* 8. Rodapé */
+.rodape {
+    text-align: center;
+    padding: 24px;
+    background: var(--cor-texto);
+    color: #fff;
+}
+
+.rodape a {
+    color: #fff;
+}
